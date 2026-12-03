@@ -1,0 +1,7 @@
+﻿ShimejiXL.exe
+ShimejiXL_Setup.exe
+*.spec
+__pycache__/
+*.pyc
+build/
+dist/
